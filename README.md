@@ -1,11 +1,7 @@
-# Pak Official Panel Resource Lab
+# Pak Official Panel
 
-Free educational marketing calculators and guides. A static website built with HTML, CSS and JavaScript. No server, build step, accounts or payments required.
+Brand-owned information and original educational articles on SMM, digital marketing and campaign analytics. Paid services, orders and customer support are available through the official website, https://pakofficialpanel.com/. This GitHub Pages site is informational only and does not process payments or offer services.
 
-## Publish
+Official terms: https://pakofficialpanel.com/privacy-policy
 
-In repository Settings → Pages, choose Deploy from a branch, `main`, `/ (root)`, and save. The website is expected at https://pakofficialpanel.github.io/ after deployment succeeds.
-
-## Maintain
-
-Tool inputs are processed locally. Update page titles, descriptions, canonical URLs and sitemap when adding new public pages. Keep educational content original and useful. No secrets or production database files belong in this public repository.
+Maintain canonical URLs, metadata and the sitemap when publishing original articles. Do not publish credentials or private customer data.
